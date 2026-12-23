@@ -3,11 +3,11 @@ class Solution(object):
         minProfit  = prices[0]
         maxProfit = 0 
 
-        for i in range(1,len(prices)):
+        for i in prices[1:]:
 
-            minProfit =  min(minProfit, prices[i])
+            minProfit =  min(minProfit, i)
 
-            maxProfit = max(maxProfit, prices[i] - minProfit)
+            maxProfit = max(maxProfit, i - minProfit)
 
         return maxProfit 
         
