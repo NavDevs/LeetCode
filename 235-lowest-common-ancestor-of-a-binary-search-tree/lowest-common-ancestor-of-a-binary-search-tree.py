@@ -15,8 +15,3 @@ class Solution(object):
                 cur = cur.right
             else:
                 return cur
-
-    
-
-        
-        
