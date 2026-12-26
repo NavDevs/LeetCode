@@ -1,12 +1,11 @@
 class Solution(object):
+    
+       
     def twoSum(self, nums, target):
-        s  = {}
-
-        for i in range(len(nums)):
-            diff  = target - nums[i]
-
-            if diff in s:
-                return [i,s[diff]]
-
-            s[nums[i]] = i
+        seen = {}
+        for i, num in enumerate(nums):
+            complement = target - num
+            if complement in seen:
+                return [seen[complement], i]
+            seen[num] = i
         
